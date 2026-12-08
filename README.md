@@ -53,47 +53,10 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
 
 ## 📊 GitHub Stats
 
-
-name: Atualizar GitHub Stats
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v6
-
-      - name: Gerar estatísticas
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=mariaair4m&show_icons=true&theme=dark&bg_color=0D1117&title_color=00FF00&icon_color=00FF00&text_color=FFFFFF
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Gerar linguagens
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=mariaair4m&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Salvar cartões
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git commit -m "Atualizar GitHub Stats" || exit 0
-          git push
+<p align="center">
+  <img src="./profile/stats.svg" height="180" alt="GitHub Stats"/>
+  <img src="./profile/top-langs.svg" height="180" alt="Top Languages"/>
+</p>
 
 
 ## 📫 Contato
