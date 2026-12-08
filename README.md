@@ -53,10 +53,7 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariaair4m&show_icons=true&theme=dark&bg_color=0D1117&title_color=00FF00&icon_color=00FF00&text_color=FFFFFF&border_color=00FF00" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaair4m&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF&border_color=00FF00" />
-</p>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaair4m&layout=compact&langs_count=6&bg_color=000000&title_color=0CE82B&text_color=FFFFFF&border_color=0CE82B"/>
 
 ---
 
