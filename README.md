@@ -62,9 +62,6 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
 
 ## 📫 Contato
 
-
-## 📫 Conecte-se comigo
-
 <p align="center">
   <a href="https://www.linkedin.com/in/maria-eduarda-moreira-692706311">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
