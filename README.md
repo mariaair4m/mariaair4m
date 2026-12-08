@@ -25,7 +25,7 @@ Atualmente, desenvolvo projetos utilizando **Java, Python e SQL**, buscando tran
 ## 🛠️ Tecnologias e ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,pycharm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,pycharm&theme=dark" />
 </p>
 
 ## 💡 Áreas de interesse
