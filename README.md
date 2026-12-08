@@ -70,7 +70,7 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
-  <a href="assets/curriculo-maria-eduarda-moreira.pdf">
+  <a href="assets/maria-eduarda-moreira-currículo.pdf">
     <img src="https://img.shields.io/badge/Meu_Currículo-00FF00?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="Meu Currículo"/>
   </a>
 
