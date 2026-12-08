@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=75&duration=1800&pause=600&color=00FF00&background=000000EE&center=true&vCenter=true&multiline=true&width=1920&height=384&lines=Ol%C3%A1!!;Eu+sou+a+Maria+Eduarda+Moreira;Estudante+de+Ciência+da+Computação" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=75&duration=1800&pause=600&color=00FF00&background=000000EE&center=true&vCenter=true&multiline=true&width=1920&height=384&lines=Ol%C3%A1!!;Eu+sou+a+Maria+Eduarda+Moreira+👩‍💻;Estudante+de+Ciência+da+Computação | Desenvolvedora em formação" alt="Typing SVG" />
 </h1>
 <br>
 
