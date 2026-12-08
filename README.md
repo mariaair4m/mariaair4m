@@ -1,46 +1,72 @@
 
-<h1 align="center">Olá! Eu sou Maria Eduarda Moreira 👩‍💻</h1>
-
-<h3 align="center">
-  Estudante de Ciência da Computação | Desenvolvedora em formação
-</h3>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&duration=2500&pause=800&color=00FF00&background=0D1117&center=true&vCenter=true&multiline=true&width=1000&height=220&lines=Ol%C3%A1!+Eu+sou+Maria+Eduarda+Moreira;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Desenvolvedora+em+forma%C3%A7%C3%A3o+%F0%9F%91%A9%F0%9F%92%BB" alt="Apresentação animada" />
+</h1>
 
 <p align="center">
-  Explorando a tecnologia através da programação,
-  desenvolvimento de sistemas e infraestrutura de TI.
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
 ---
 
 ## 👩‍💻 Sobre mim
 
-Sou estudante de Ciência da Computação, atualmente no 7º semestre, interessada em desenvolvimento de software, banco de dados, hardware e infraestrutura de TI.
+Olá! Sou Maria Eduarda Moreira, estudante de Ciência da Computação e apaixonada por tecnologia.
 
-Tenho experiência acadêmica e prática com Java, Python e SQL, desenvolvendo projetos que envolvem programação, integração de sistemas e resolução de problemas.
+Tenho interesse em desenvolvimento de software, banco de dados, hardware e infraestrutura de TI.
 
-Estou sempre buscando aprender novas tecnologias e transformar conhecimentos em projetos práticos.
+Atualmente, desenvolvo projetos utilizando **Java, Python e SQL**, buscando transformar conhecimentos acadêmicos em soluções práticas e aprimorar minhas habilidades em programação.
+
+Estou sempre explorando novas tecnologias, aprendendo e desenvolvendo projetos para evoluir profissionalmente na área de tecnologia.
+
+---
 
 ## 🛠️ Tecnologias e ferramentas
 
-<!-- Adicionar badges das tecnologias -->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,pycharm&theme=dark" />
+</p>
 
-## 🎯 Áreas de interesse
+## 💡 Áreas de interesse
 
-- Desenvolvimento de software
-- Banco de dados
-- Hardware e infraestrutura de TI
-- Redes de computadores
-- Visão computacional
+- 💻 Desenvolvimento de software
+- 🗄️ Banco de dados e SQL
+- 🖥️ Hardware e infraestrutura de TI
+- 🌐 Redes de computadores
+- 🤖 Visão computacional
+
+---
 
 ## 🚀 Projetos em destaque
 
-<!-- Adicionar aqui seus principais repositórios -->
+<!-- Adicione aqui seus principais projetos -->
+
+### 🔹 Nome do projeto
+Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
+
+**Tecnologias:** Python | Java | MySQL
+
+[🔗 Acessar repositório](LINK_DO_REPOSITORIO)
+
+---
 
 ## 📊 GitHub Stats
 
-<!-- Adicionar estatísticas do GitHub -->
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mariaair4m&show_icons=true&theme=dark&bg_color=0D1117&title_color=00FF00&icon_color=00FF00&text_color=FFFFFF&border_color=00FF00" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariaair4m&layout=compact&langs_count=6&theme=dark&bg_color=0D1117&title_color=00FF00&text_color=FFFFFF&border_color=00FF00" />
+</p>
 
-## 📫 Contato
+---
 
-- LinkedIn: [Meu LinkedIn](https://www.linkedin.com/)
-- GitHub: [@mariaair4m](https://github.com/mariaair4m)
+## 📫 Vamos nos conectar?
+
+<p align="center">
+  <a href="https://github.com/mariaair4m">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <!-- Adicione seu LinkedIn quando inserir o endereço correto -->
+</p>
