@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&duration=1200&pause=800&color=00FF00&background=000000EE&center=true&vCenter=true&multiline=true&width=1000&height=220&lines=Ol%C3%A1!+Eu+sou+Maria+Eduarda+Moreira;Estudante+de+Ciência+da+Computação+|;Desenvolvedora+em+formação" alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=45&duration=1200&pause=400&color=00FF00&background=000000EE&center=true&vCenter=true&multiline=true&width=1000&height=220&lines=Ol%C3%A1!+Eu+sou+Maria+Eduarda+Moreira;Estudante+de+Ciência+da+Computação+|;Desenvolvedora+em+formação" alt="Apresentação animada" />
 </h1>
 
 <p align="center">
