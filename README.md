@@ -66,5 +66,10 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
   <a href="https://github.com/mariaair4m">
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Adicione seu LinkedIn quando inserir o endereço correto -->
+    <a href="./assets/curriculo-maria-eduarda-moreira.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Meu_Currículo-00FF00?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="Currículo PDF"/>
+  </a>
+  <a href="https://github.com/mariaair4m" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
