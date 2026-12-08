@@ -62,14 +62,20 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
 
 ## 📫 Contato
 
+
+## 📫 Conecte-se comigo
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/maria-eduarda-moreira-692706311" target="_blank">
+  <a href="https://www.linkedin.com/in/maria-eduarda-moreira-692706311">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-    <a href="./assets/curriculo-maria-eduarda-moreira.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Meu_Currículo-00FF00?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="Currículo PDF"/>
+
+  <a href="assets/curriculo-maria-eduarda-moreira.pdf">
+    <img src="https://img.shields.io/badge/Meu_Currículo-00FF00?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="Meu Currículo"/>
   </a>
-  <a href="https://github.com/mariaair4m" target="_blank">
+
+  <a href="https://github.com/mariaair4m">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
+
