@@ -25,7 +25,7 @@ Atualmente, desenvolvo projetos utilizando **Java, Python e SQL**, buscando tran
 ## 🛠️ Tecnologias e ferramentas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css,pycharm&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,html,css&theme=dark" />
 </p>
 
 ## 💡 Áreas de interesse
@@ -60,7 +60,7 @@ Breve descrição do projeto, seu objetivo e as tecnologias utilizadas.
 
 ---
 
-## 📫 Vamos nos conectar?
+## 📫 Contato
 
 <p align="center">
   <a href="https://github.com/mariaair4m">
